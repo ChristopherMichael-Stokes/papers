@@ -1,0 +1,6 @@
+[global]
+line-length = 100
+
+# index rows hold a full title and takeaway on one line
+[MD013]
+tables = false
