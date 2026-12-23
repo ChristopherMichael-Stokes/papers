@@ -1,6 +1,7 @@
 [global]
 line-length = 100
 
-# index rows hold a full title and takeaway on one line
+# index rows and title headings hold a full paper title on one line
 [MD013]
 tables = false
+headings = false

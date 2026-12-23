@@ -1,4 +1,4 @@
 # Paper index
 
-| Id | Title | Year | Projects | Code | Takeaway | Notes |
+| Id | Title | Year | Source | Code | Takeaway | Notes |
 |---|---|---|---|---|---|---|
